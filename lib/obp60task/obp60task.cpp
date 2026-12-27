@@ -211,6 +211,8 @@ void registerAllPages(PageList &list){
     list.add(&registerPageOneValue);
     extern PageDescription registerPageTwoValues;
     list.add(&registerPageTwoValues);
+    extern PageDescription registerPageTwoBigValues;
+    list.add(&registerPageTwoBigValues);
     extern PageDescription registerPageThreeValues;
     list.add(&registerPageThreeValues);
     extern PageDescription registerPageSixValues;
